@@ -10,6 +10,22 @@ The aircraft now uses CI-22B as its plugin filename and aircraft identifier. Thi
 
 **Upgrading** — Remove the earlier variant DLL before installing. Its filename changed, so copying the new file alone leaves both versions active. Back up saves and custom missions first. Older loadouts may need the aircraft reselected. Saves or missions tied to its previous identifier may require the previous version.
 
+## Screenshots
+
+In-game screenshots of the CI-22B Cricket 1.4.0 in Temperate Camo. [Jump to installation](#installation).
+
+**Straight wings**
+
+The front quarter view shows the full span and the spacing between the wing pylons.
+
+[![The camouflaged CI-22B flying over the coast with four wing stores](screenshots/cricket-coast.png)](screenshots/cricket-coast.png)
+
+**Revised tail**
+
+From behind, you can see how the raised tailplane bridges the two booms above the propeller.
+
+[![Rear view of the pusher propeller between the twin tail booms](screenshots/cricket-tail.png)](screenshots/cricket-tail.png)
+
 ## Installation
 
 Tested in single player on Windows with Nuclear Option 0.35.4 and BepInEx 5.4.23.6. Close the game and back up your current mod and active pack outside the game folder. Extract the downloaded ZIP in Downloads. Choose one installation method.
