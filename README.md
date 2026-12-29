@@ -1,0 +1,38 @@
+# CI-22B Cricket
+
+A separate single-player aircraft for Nuclear Option with straight wings, a revised tail and four custom finishes.
+
+**[Download the latest CI-22B Cricket ZIP](https://github.com/redlinejp/CI-22B/releases/latest/download/CI-22B.zip)** · [All releases](https://github.com/redlinejp/CI-22B/releases) · by redline_jp
+
+## Version 1.4.0
+
+The aircraft now uses CI-22B as its plugin filename and aircraft identifier. This release retains the 1.3.4 airframe, handling and landing gear corrections.
+
+**Upgrading** — Remove the earlier variant DLL before installing. Its filename changed, so copying the new file alone leaves both versions active. Back up saves and custom missions first. Older loadouts may need the aircraft reselected. Saves or missions tied to its previous identifier may require the previous version.
+
+## Installation
+
+Tested in single player on Windows with Nuclear Option 0.35.4 and BepInEx 5.4.23.6. Close the game and back up your current mod and active pack outside the game folder. Extract the downloaded ZIP in Downloads. Choose one installation method.
+
+### Nuclear Option Mod Manager (NOMM 5.6.0)
+
+1. Disable and remove the previous version of this mod in NOMM. Keep your backup.
+2. In **Library → Add from File**, select the extracted **NOMM/CI-22B.dll**. Keep the ZIP in case NOMM moves the file.
+3. Enable the new entry in your active pack. If already enabled, toggle it off and on to refresh the pack. Launch Nuclear Option.
+
+### Manual BepInEx installation
+
+1. In Steam, right-click **Nuclear Option → Manage → Browse local files**. Make sure BepInEx 5 is installed and has run once.
+2. Remove the previous version of this mod. Copy **CI-22B.dll** from the extracted NOMM folder directly into **Nuclear Option/BepInEx/plugins/**. Keep only one copy. Leave the ZIP and README outside the game.
+
+## Flying the CI-22B
+
+Open **Free Flight on Heartland** and choose a base that offers the CI-22. Select **CI-22B Cricket** in the aircraft list. The stock CI-22 keeps its own entry. Mission restrictions and supply still apply.
+
+Choose Matte Gray or Temperate Camo for BDF, or Desert Camo or Matte Black for PALA. The first paint load can take a moment. The aircraft requires BC7 support and 4096-pixel textures.
+
+[GP-06 Crossfire](https://github.com/redlinejp/GP-06-Crossfire/releases/latest) is optional. Use version 0.4.6 or later with this release.
+
+## Uninstall
+
+Close the game. Disable the entry in NOMM or remove **CI-22B.dll** from the plugins folder for a manual install. Restore your backup if you need the previous version.
