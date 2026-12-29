@@ -2,7 +2,7 @@
 
 A separate single-player aircraft for Nuclear Option with straight wings, a revised tail and four custom finishes.
 
-**[Download the latest CI-22B Cricket ZIP](https://github.com/redlinejp/CI-22B/releases/latest/download/CI-22B.zip)** · [All releases](https://github.com/redlinejp/CI-22B/releases) · by redline_jp
+**[Download the latest CI-22B Cricket ZIP](https://github.com/redlinejp/CI-22B/releases/latest/download/CI-22B.zip)** · [All releases](https://github.com/redlinejp/CI-22B/releases) · [Build from source](BUILD.md) · by redline_jp
 
 ## Version 1.4.0
 
@@ -36,3 +36,11 @@ Choose Matte Gray or Temperate Camo for BDF, or Desert Camo or Matte Black for P
 ## Uninstall
 
 Close the game. Disable the entry in NOMM or remove **CI-22B.dll** from the plugins folder for a manual install. Restore your backup if you need the previous version.
+
+## Source and compatibility
+
+[Plugin source](src/) · [Build instructions](BUILD.md)
+
+This mod can be installed on its own. The five standalone plugins passed offline loader checks individually and together on Nuclear Option 0.35.4. Combined gameplay, multiplayer and Steam Deck operation remain unverified for this set.
+
+Other Nuclear Option mods — [GP-06-Crossfire](https://github.com/redlinejp/GP-06-Crossfire) · [Flightview](https://github.com/redlinejp/Flightview) · [AceTargeting](https://github.com/redlinejp/AceTargeting) · [TracerCam](https://github.com/redlinejp/TracerCam)
