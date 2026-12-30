@@ -4,11 +4,11 @@ A separate single-player aircraft for Nuclear Option with straight wings, a revi
 
 **[Download the latest CI-22B Cricket ZIP](https://github.com/redlinejp/CI-22B/releases/latest/download/CI-22B.zip)** · [All releases](https://github.com/redlinejp/CI-22B/releases) · [Build from source](BUILD.md) · by redline_jp
 
-## Version 1.4.0
+## Version 1.4.1
 
-The aircraft now uses CI-22B as its plugin filename and aircraft identifier. This release retains the 1.3.4 airframe, handling and landing gear corrections.
+The aircraft can register again after the game rebuilds its catalog. It keeps the CI-22B filename, identifier, handling and finishes from 1.4.0.
 
-**Upgrading** — Remove the earlier variant DLL before installing. Its filename changed, so copying the new file alone leaves both versions active. Back up saves and custom missions first. Older loadouts may need the aircraft reselected. Saves or missions tied to its previous identifier may require the previous version.
+**Upgrading** — If upgrading from before 1.4.0, remove the earlier variant DLL before installing. Its filename changed, so copying the new file alone leaves both versions active. Back up saves and custom missions first. Older loadouts may need the aircraft reselected. Saves or missions tied to its previous identifier may require the previous version.
 
 ## Screenshots
 
@@ -28,7 +28,7 @@ From behind, you can see how the raised tailplane bridges the two booms above th
 
 ## Installation
 
-Tested in single player on Windows with Nuclear Option 0.35.4 and BepInEx 5.4.23.6. Close the game and back up your current mod and active pack outside the game folder. Extract the downloaded ZIP in Downloads. Choose one installation method.
+Built for single player on Windows with Nuclear Option 0.35.4 and BepInEx 5.4.23.6. Close the game and back up your current mod and active pack outside the game folder. Extract the downloaded ZIP in Downloads. Choose one installation method.
 
 ### Nuclear Option Mod Manager (NOMM 5.6.0)
 

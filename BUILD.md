@@ -1,4 +1,4 @@
-# Building CI-22B Cricket 1.4.0
+# Building CI-22B Cricket 1.4.1
 
 Use a Windows x64 installation of Nuclear Option 0.35.4 with BepInEx 5.4.23.6 for Mono. The build uses Windows PowerShell 5.1 or PowerShell 7 and the 64-bit .NET Framework C# compiler. No other mod is required.
 
@@ -22,3 +22,5 @@ With the game closed, follow the [installation instructions](README.md) using th
 [CI-22B.cs](src/CI-22B.cs) registers the aircraft. [Airframe](src/Airframe.cs) and [Aerodynamics](src/Aerodynamics.cs) describe the variant. [Surfaces](src/Surfaces.cs) and [Coating](src/Coating.cs) read the mod's geometry and finish data under [resources](resources/).
 
 The six additional C# files in [tools/SurfaceBake](tools/SurfaceBake/) are the offline paint generator. It takes a neutral shell and an output directory. The finished geometry and texture data required to compile the plugin are included. Regenerating artwork from an authoring scene is separate from building the mod.
+
+[AircraftRegistration](src/AircraftRegistration.cs) owns the catalog entry and network index. It verifies the template and checks ownership before replacing or removing entries.
